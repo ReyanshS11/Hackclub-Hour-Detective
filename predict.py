@@ -11,7 +11,7 @@ pred = model.predict(data)
 
 submission = pd.DataFrame({
     "project_id": test["project_id"],
-    "hours_spend": pred
+    "hours_spent": pred
 })
 
 submission.to_csv("predictions.csv")
