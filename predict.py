@@ -15,4 +15,4 @@ submission = pd.DataFrame({
     "hours_spent": pred
 })
 
-submission.to_csv("predictions.csv")
+submission.to_csv("predictions.csv", index=False)
