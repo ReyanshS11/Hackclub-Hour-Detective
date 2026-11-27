@@ -6,6 +6,7 @@ model = pickle.load(open("model.sav", 'rb'))
 test = pd.read_csv("test.csv")
 
 data = test.drop(columns=["project_id"])
+data = data.drop(columns=data.select_dtypes("object"))
 data = data.fillna(data.median())
 
 pred = model.predict(data)
